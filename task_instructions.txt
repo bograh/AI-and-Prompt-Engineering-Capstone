@@ -1,0 +1,32 @@
+TASK INSTRUCTIONS
+
+Task Title:
+Handle NullPointerException in UserService
+
+Objective:
+Fix the runtime NullPointerException occurring in UserService.printUserDetails() when currentUser is null.
+
+Description:
+The application crashes because UserService attempts to call getName() on a null currentUser object. Your task is to update the code so that it safely handles cases where the user has not been initialized.
+
+Steps to Complete the Task:
+1. Open UserService.java.
+2. Locate the printUserDetails() method.
+3. Add a null check for currentUser before calling currentUser.getName().
+4. If currentUser is null, print a safe fallback message such as "No user is currently logged in."
+5. Ensure the application does not crash when currentUser is null.
+
+Acceptance Criteria:
+- The application no longer throws a NullPointerException.
+- The method behaves gracefully when currentUser is not initialized.
+- Existing functionality remains unchanged when currentUser is not null.
+
+Constraints:
+- Do not change method signatures.
+- Do not introduce new external libraries.
+
+Deliverable:
+Submit the updated UserService.java file or a patch showing the changes.
+
+Deadline:
+Complete the task as soon as possible.

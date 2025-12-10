@@ -1,0 +1,25 @@
+{
+  "bug_id": "BUG-001",
+  "title": "NullPointerException when calling User.getName()",
+  "type": "runtime_error",
+  "severity": "high",
+  "status": "open",
+  "environment": {
+    "language": "Java",
+    "runtime": "JVM",
+    "module": "UserService"
+  },
+  "summary": "Application crashes due to NullPointerException when attempting to access getName() on a null currentUser object.",
+  "steps_to_reproduce": [
+    "Start the application",
+    "Invoke Main.main()",
+    "Call UserService.printUserDetails() while currentUser is not initialized"
+  ],
+  "expected_result": "The application should handle a missing user gracefully without throwing an exception.",
+  "actual_result": "A NullPointerException is thrown and the application terminates.",
+  "stack_trace": "java.lang.NullPointerException: Cannot invoke \"User.getName()\" because \"this.currentUser\" is null\n    at UserService.printUserDetails(UserService.java:9)\n    at Main.main(Main.java:9)",
+  "root_cause": "currentUser is null when UserService.printUserDetails() attempts to invoke getName().",
+  "possible_fix": "Add a null check for currentUser before calling getName(), or ensure currentUser is initialized before use.",
+  "reported_by": "automated_test",
+  "report_date": "2025-12-10"
+}
