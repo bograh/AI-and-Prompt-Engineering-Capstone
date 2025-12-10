@@ -1,1 +1,1 @@
-# ai-and-prompt-engineering-capstone-project
+# AI-and-Prompt-Engineering-Capstone
